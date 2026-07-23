@@ -1,0 +1,12 @@
+<form method="get">
+  <input type="text" name="q" value="{{ q }}" placeholder="Qidiruv...">
+  <button>Qidirish</button>
+</form>
+
+<ul>
+{% for b in books %}
+  <li>{{ b.title }}</li>
+{% empty %}
+  <li>Hech narsa topilmadi</li>
+{% endfor %}
+</ul>

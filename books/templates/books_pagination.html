@@ -1,0 +1,15 @@
+<ul>
+{% for book in books %}
+  <li>{{ book.title }}</li>
+{% endfor %}
+</ul>
+
+<nav>
+{% if page_obj.has_previous %}
+  <a href="?page={{ page_obj.previous_page_number }}">Oldingi</a>
+{% endif %}
+
+{% if page_obj.has_next %}
+  <a href="?page={{ page_obj.next_page_number }}">Keyingi</a>
+{% endif %}
+</nav>
